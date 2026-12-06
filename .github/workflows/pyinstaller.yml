@@ -30,7 +30,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
           pip install pyinstaller
-          yt-dlp -U --update-to master
+          python -m pip install --upgrade https://github.com/yt-dlp/yt-dlp/archive/master.tar.gz
 
       - name: Download Deno
         shell: pwsh
